@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "NabilsBoyfriendMoktar",
   "bot-account": {
-    "username": "Slobot00",
-    "password": "",
+    "username": "NabilsBoyfriendMoktar",
+    "password": "ezgiceren",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
-    "version": "",
+    "ip": "Joblessguys.aternos.me",
+    "port": 21077,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
